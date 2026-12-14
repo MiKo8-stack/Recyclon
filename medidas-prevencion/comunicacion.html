@@ -345,6 +345,61 @@
 			</tr>
 		</table>
 	</form>
+    <form method="post" action="mailto:info@recyclon.es" enctype="text/plain">
+        <table width="100%" border="1" cellpadding="12" cellspacing="0">
+            <tr>
+                <td>
+                    <h2><a id="aviso"></a>Formulario de aviso de peligro</h2>
+                    <p>Si no puedes hablar con el responsable en el momento, puedes dejar constancia del aviso
+                        rellenando este formulario. Incluye lo que has visto, dónde y desde cuándo.</p>
+                    <fieldset>
+                        <legend>Datos de la persona que avisa</legend>
+                        <p>
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" name="nombre" id="nombre" size="30" maxlength="60" tabindex="1" />
+                        </p>
+                        <p>
+                            <label for="zona">Zona:</label>
+                            <select name="zona" id="zona" tabindex="2">
+                                <option value="almacen" selected="selected">Almacén</option>
+                                <option value="oficina">Oficina y administración</option>
+                                <option value="reparto">Reparto y logística</option>
+                                <option value="atencion">Atención comercial</option>
+                                <option value="mantenimiento">Mantenimiento y limpieza</option>
+                            </select>
+                        </p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo de peligro</legend>
+                        <p>
+                            <input type="radio" name="peligro" id="p-suelo" value="suelo" checked="checked"
+                                tabindex="3" />
+                            <label for="p-suelo">Suelo mojado u obstáculos</label><br />
+                            <input type="radio" name="peligro" id="p-estanteria" value="estanteria" tabindex="4" />
+                            <label for="p-estanteria">Estantería o pila de cajas inestable</label><br />
+                            <input type="radio" name="peligro" id="p-electrico" value="electrico" tabindex="5" />
+                            <label for="p-electrico">Cable o equipo dañado</label><br />
+                            <input type="radio" name="peligro" id="p-otro" value="otro" tabindex="6" />
+                            <label for="p-otro">Otro</label>
+                        </p>
+                        <p>
+                            <label for="descripcion">Descripción (qué, dónde y desde cuándo):</label><br />
+                            <textarea name="descripcion" id="descripcion" rows="5" cols="50" tabindex="7"></textarea>
+                        </p>
+                        <p>
+                            <input type="checkbox" name="avisado" id="avisado" value="si" tabindex="8" />
+                            <label for="avisado">Ya he avisado al responsable de palabra</label>
+                        </p>
+                    </fieldset>
+                    <p>
+                        <input type="submit" name="enviar" value="Enviar aviso" tabindex="9" />
+                        <input type="reset" name="borrar" value="Borrar datos" tabindex="10" />
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </form>
+
     <hr />
 
     <!-- COMPROMISO -->
